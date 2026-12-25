@@ -1,8 +1,7 @@
 no_resolve: true
 domain_set:
 # CC
-  - cc.coemn.com
-  - cc.mnyvc.xyz
+#  - ccemby.eu.org
 
 # 假日旅馆
   - nano.jmsuper.com
@@ -20,16 +19,12 @@ domain_set:
 #  - embygogo.entertang.work
 
 # 予初
-#  - 13.yusen.cyou
-#  - aaa.yusen6.ccwu.cc
-  - emby.yusen.us.ci
-#  - embya.yusen.cyou
-#  - emby.yusen.cc.cd
+#  - yuchu.tv
 
 # 影桥
 #  - yq.riroro.com
 
-# 
-# - 
+# 练习生的日常
+#  - thxnk.cc
 domain_suffix_set:
   - rexnow.tv
