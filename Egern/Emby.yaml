@@ -1,28 +1,42 @@
 no_resolve: true
 domain_set:
 # CC
-#  - ccemby.eu.org
+  - ccemby.eu.org
 
 # 假日旅馆
-  - nano.jmsuper.com
-  - nano.cr18.eu.org
+#  - nano.jmsuper.com
+#  - nano.cr18.eu.org
 
 # SNTP
-  - lite.cn2gias.uk
+#  - lite.cn2gias.uk
   - std.cn2gias.uk
-#  - s2.array2026.cc
-#  - s3.array2026.com
+  - s2.array2026.cc
+  - s3.array2026.com
 
 # ETFLIX
-#  - goemby.entertang.work
-#  - goemby.etflix.lo1
-#  - embygogo.entertang.work
+  - goemby.entertang.work
+  - goemby.etflix.lo1
+  - embygogo.entertang.work
 
 # 予初
-#  - yuchu.tv
+  - yuchu.tv
 
 # 影桥
-#  - yq.riroro.com
+  - yq.riroro.com
 
 # 练习生的日常
-#  - thxnk.cc
+  - thxnk.cc
+
+# Orrin
+  - orrin.20031104.xyz
+  
+# 略略略
+  - emby1.5671234.xyz
+  - emby2.5671234.xyz
+  - emby18.5671234.xyz
+  
+# 合欢
+  - hehuan.riroro.com
+  
+# Nebula
+  - emby.nebula-media.org
