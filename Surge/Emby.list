@@ -1,18 +1,40 @@
-DOMAIN-SUFFIX,cc.coemn.com
-DOMAIN-SUFFIX,cc.mnyvc.xyz
-DOMAIN-SUFFIX,nano.jmsuper.com
-DOMAIN-SUFFIX,nano.cr18.eu.org
-DOMAIN-SUFFIX,lite.cn2gias.uk
+# CC
+DOMAIN-SUFFIX,ccemby.eu.org
+
+# 假日旅馆
+# DOMAIN-SUFFIX,nano.jmsuper.com
+# DOMAIN-SUFFIX,nano.cr18.eu.org
+
+# SNTP
+# DOMAIN-SUFFIX,lite.cn2gias.uk
 DOMAIN-SUFFIX,std.cn2gias.uk
-# DOMAIN-SUFFIX,s2.array2026.cc
-# DOMAIN-SUFFIX,s3.array2026.com
-# DOMAIN-SUFFIX,goemby.entertang.work
-# DOMAIN-SUFFIX,goemby.etflix.lo1
-# DOMAIN-SUFFIX,embygogo.entertang.work
-# DOMAIN-SUFFIX,13.yusen.cyou
-# DOMAIN-SUFFIX,aaa.yusen6.ccwu.cc
-DOMAIN-SUFFIX,emby.yusen.us.ci
-# DOMAIN-SUFFIX,embya.yusen.cyou
-# DOMAIN-SUFFIX,emby.yusen.cc.cd
-# DOMAIN-SUFFIX,qiaoying.riroro.com
-DOMAIN-SUFFIX,rexnow.tv
+DOMAIN-SUFFIX,s2.array2026.cc
+DOMAIN-SUFFIX,s3.array2026.com
+
+# ETFLIX
+DOMAIN-SUFFIX,goemby.entertang.work
+DOMAIN-SUFFIX,goemby.etflix.lo1
+DOMAIN-SUFFIX,embygogo.entertang.work
+
+# 予初
+DOMAIN-SUFFIX,yuchu.tv
+
+# 影桥
+DOMAIN-SUFFIX,yq.riroro.com
+
+# 练习生的日常
+DOMAIN-SUFFIX,thxnk.cc
+
+# Orrin
+DOMAIN-SUFFIX,orrin.20031104.xyz
+  
+# 略略略
+DOMAIN-SUFFIX,emby1.5671234.xyz
+DOMAIN-SUFFIX,emby2.5671234.xyz
+DOMAIN-SUFFIX,emby18.5671234.xyz
+  
+# 合欢
+DOMAIN-SUFFIX,hehuan.riroro.com
+  
+# Nebula
+DOMAIN-SUFFIX,emby.nebula-media.org
